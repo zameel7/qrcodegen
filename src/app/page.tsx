@@ -26,9 +26,9 @@ const useCases = [
   ['ri-wifi-line', 'Wi-Fi / landing links', 'Point to access info or a welcome page.'],
 ];
 const projects = [
-  ['trim.it', 'https://trimit.zameel7.me'], ['CalSync', 'https://calsync.zameel7.me'],
-  ['Photo Frame', 'https://photoframe.zameel7.me'], ['Sight Moon', 'https://moon.zameel7.me'],
-  ['Slice of Shame', 'https://slice.zameel7.me'], ['Adkar Champ', 'https://adkar.zameel7.me'],
+  ['trim.it', 'https://trimit.manyby.one'], ['CalSync', 'https://calsync.manyby.one'],
+  ['Photo Frame', 'https://photoframe.manyby.one'], ['Sight Moon', 'https://moon.manyby.one'],
+  ['Slice of Shame', 'https://slice.manyby.one'], ['Adkar Champ', 'https://adkar.manyby.one'],
   ['zameel7.me', 'https://www.zameel7.me'],
 ];
 

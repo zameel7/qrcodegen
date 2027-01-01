@@ -1,4 +1,4 @@
-export const siteUrl = 'https://qrcode.zameel7.me';
+export const siteUrl = 'https://qrcode.manyby.one';
 export const siteName = 'QRapid';
 export const siteTitle = 'QRapid: Dynamic QR Code Generator with Scan Analytics';
 export const siteDescription =
