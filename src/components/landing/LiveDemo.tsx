@@ -14,7 +14,7 @@ const swatches = [
 type Level = 'L' | 'M' | 'Q' | 'H';
 
 export default function LiveDemo({ onDynamic }: { onDynamic: (url: string) => void }) {
-  const [url, setUrl] = useState('https://qrcode.zameel7.me');
+  const [url, setUrl] = useState('https://qrcode.manyby.one');
   const [color, setColor] = useState(0);
   const [transparent, setTransparent] = useState(false);
   const [level, setLevel] = useState<Level>('M');
